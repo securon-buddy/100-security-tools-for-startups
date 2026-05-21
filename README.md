@@ -1,4 +1,4 @@
-# 🚀 100 Security Tools Every Startup Founder Should Know (GenZ Edition)
+# 🚀 100 Security Tools Every Startup Founder Should Know
 
 Imagine shipping features 24/7 just to get wiped out by a script kiddie. Certified clown behavior 🤡. If you're building a startup or an indie platform, security isn't a "we'll handle it later" vibe—it's the whole foundation. 
 
